@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Here's the **final polished version** of your `README.md` project description, integrating the JLPT App details and the full crawling pipeline workflow in a clean, professional, and GitHub-friendly format:
 
 ---
@@ -41,18 +42,14 @@ This platform provides a comprehensive learning experience for users preparing f
 * **Docker** – For containerized deployment and development environments.
 
 ---
-
-<<<<<<< HEAD
 ## 🚀 Sample JLPT Data Sources
    * [DethiTiengNhat.com](https://dethitiengnhat.com/jlpt/N1/201412/1)
    * [LopHocTiengNhat.com](https://m.lophoctiengnhat.com/de-thi-nang-luc-tieng-nhat-jlpt_n1.html)
    * [Kosei.vn](https://kosei.vn/hot-33-tong-hop-de-thi-jlpt-n1-cac-nam-tai-mien-phi-ban-day-du-n3016.htm)
 ---
-=======
 1. Clone the repository:
    ```bash
    git clone https://github.com/doanbao2101/japanese-exam.git
->>>>>>> 591d4ae (Update README.md)
 
 ## 🛠️ Crawling & ETL Workflow
 
